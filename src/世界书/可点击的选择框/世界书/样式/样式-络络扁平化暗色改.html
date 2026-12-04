@@ -18,7 +18,7 @@
     border-radius: 12px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
     padding: 18px 20px;
-    cursor: default;
+    cursor: pointer;
     border: 1px solid rgba(255, 255, 255, 0.04);
     transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
     overflow: hidden;
@@ -30,10 +30,6 @@
     font-weight: 400;
     line-height: 1.6;
     height: 100%;
-  }
-
-  .last_mes .roleplay_options_item {
-    cursor: pointer;
   }
 
   .roleplay_options_item::after {
@@ -49,22 +45,22 @@
     z-index: -1;
   }
 
-  .last_mes .roleplay_options_item:hover {
+  .roleplay_options_item:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
     background: rgba(58, 58, 58, 0.75);
     border-color: rgba(200, 200, 200, 0.15);
   }
 
-  .last_mes .roleplay_options_item:hover::after {
+  .roleplay_options_item:hover::after {
     opacity: 1;
   }
 
-  .last_mes .roleplay_options_item:hover .roleplay_options_content {
+  .roleplay_options_item:hover .roleplay_options_content {
     color: #e5e5e5;
   }
 
-  .last_mes .roleplay_options_item:active {
+  .roleplay_options_item:active {
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   }
@@ -82,7 +78,7 @@
     transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
-  .last_mes .roleplay_options_item:hover:before {
+  .roleplay_options_item:hover:before {
     transform: scaleX(1);
   }
 

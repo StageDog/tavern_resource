@@ -59,7 +59,7 @@
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     padding: 14px 16px;
-    cursor: default;
+    cursor: pointer;
     border: 1px solid rgba(255, 255, 255, 0.04);
     transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
     overflow: hidden;
@@ -97,10 +97,6 @@
       transform-origin: top;
       transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
-  }
-
-  .last_mes &_item {
-    cursor: pointer;
 
     &:hover {
       transform: translateY(-2px);
