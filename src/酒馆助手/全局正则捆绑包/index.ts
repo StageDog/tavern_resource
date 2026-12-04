@@ -1,7 +1,10 @@
+import { loadReadme } from '@util/script';
 import { importRegexes, initButtons } from './buttons';
 import { useBundleStore } from './store';
 
 async function init() {
+  loadReadme('https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/src/酒馆助手/全局正则捆绑包/README.md');
+
   const store = useBundleStore();
   $(window).on('pagehide', store.disableBoundRegexes);
   initButtons();
